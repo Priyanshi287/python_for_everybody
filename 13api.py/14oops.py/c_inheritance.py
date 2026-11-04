@@ -31,6 +31,7 @@ x.printname()
 """
 
 """
+#multiple inheritance
 #super keyword
 class Person:
   def __init__(self, fname, lname):
